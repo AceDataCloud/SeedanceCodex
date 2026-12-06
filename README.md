@@ -1,5 +1,7 @@
 # Seedance for Codex
 
+> **Current Seedance plugin for ChatGPT and Codex.** Ace Data Cloud now maintains the OAuth-connected plugin in SeedanceMCP. Download its portable ZIP from the service release. Users of this legacy Codex marketplace can install the replacement separately and connect their Ace account. The tagged versions retain the original Skill and token-based setup. [Current release](https://github.com/AceDataCloud/SeedanceMCP/releases/tag/openai-ace-seedance-2026.1207.0) · [Download plugin ZIP](https://github.com/AceDataCloud/SeedanceMCP/releases/download/openai-ace-seedance-2026.1207.0/ace-seedance-2026.1207.0.zip) · [Service plugin guide](https://github.com/AceDataCloud/SeedanceMCP/tree/main/openai)
+
 Text-to-video and image-to-video generation in Codex, provided by **Ace Data Cloud**. This independent plugin reuses the [existing Seedance MCP](https://github.com/AceDataCloud/MCPs/tree/main/seedance); it does not duplicate the server or change its billing. It is not published or endorsed by the service brand or by OpenAI.
 
 [简体中文](readme/README_zh_Hans.md) · [Current API pricing](https://platform.acedata.cloud/models?utm_source=opensource&utm_medium=referral&utm_campaign=evergreen&utm_content=seedancecodex_readme_pricing) · [Register / sign in](https://platform.acedata.cloud/?utm_source=opensource&utm_medium=referral&utm_campaign=evergreen&utm_content=seedancecodex_readme_register)
